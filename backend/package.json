@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon src/index.js",
+    "dev": "node init && nodemon src/index.js",
     "trigger": "node trigger.js",
-    "dev:all": "concurrently \"npm run dev\" \"npm run dev --prefix ../frontend\"",
+    "dev:all": "node init && concurrently \"npm run dev\" \"npm run dev --prefix ../frontend\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
