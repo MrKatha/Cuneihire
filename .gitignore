@@ -31,7 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -49,3 +48,4 @@ frontend/public/cuneihire-extension.zip
 
 # Personal Claude Code permission overrides (machine-local, never shared)
 .claude/settings.local.json
+config.bat
